@@ -1,0 +1,9 @@
+# RAT Scanner app dependencies (matches the lab's requirements)
+tensorflow
+dpkt
+numpy
+pandas
+scikit-learn
+# The desktop GUI uses Tkinter from the Python standard library.
+# On Ubuntu, install it with: sudo apt-get install python3-tk
+# (No gradio / web server is required for the native desktop app.)
