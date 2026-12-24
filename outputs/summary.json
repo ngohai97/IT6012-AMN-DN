@@ -1,0 +1,79 @@
+{
+  "framework": "PyTorch 2.6.0+cu124",
+  "device": "cuda (NVIDIA GeForce RTX 3050 Ti Laptop GPU)",
+  "label_level": "category",
+  "n_classes": 7,
+  "group_by": "file",
+  "n_train": 129,
+  "n_test": 44,
+  "n_train_groups": 129,
+  "n_test_groups": 44,
+  "n_unknown": 0,
+  "epochs": 50,
+  "preprocessing": {
+    "n_tdp": 5,
+    "kmax": 256,
+    "min_tdp": 3,
+    "bg_filter": true
+  },
+  "binary": {
+    "64": {
+      "accuracy": 0.9318181818181818,
+      "macro_f1": 0.9300476947535772,
+      "file_accuracy": 0.9318181818181818,
+      "file_macro_f1": 0.9300476947535772
+    },
+    "128": {
+      "accuracy": 0.9318181818181818,
+      "macro_f1": 0.9300476947535772,
+      "file_accuracy": 0.9318181818181818,
+      "file_macro_f1": 0.9300476947535772
+    },
+    "256": {
+      "accuracy": 0.9090909090909091,
+      "macro_f1": 0.905982905982906,
+      "file_accuracy": 0.9090909090909091,
+      "file_macro_f1": 0.905982905982906
+    }
+  },
+  "multiclass": {
+    "64": {
+      "accuracy": 0.8863636363636364,
+      "macro_f1": 0.7410518053375196,
+      "top3_accuracy": 0.9772727272727273,
+      "malware_vs_benign_accuracy": 0.9090909090909091,
+      "file_accuracy": 0.8863636363636364,
+      "file_macro_f1": 0.7410518053375196
+    },
+    "128": {
+      "accuracy": 0.9090909090909091,
+      "macro_f1": 0.7634787248232626,
+      "top3_accuracy": 0.9545454545454546,
+      "malware_vs_benign_accuracy": 0.9318181818181818,
+      "file_accuracy": 0.9090909090909091,
+      "file_macro_f1": 0.7634787248232626
+    },
+    "256": {
+      "accuracy": 0.8863636363636364,
+      "macro_f1": 0.7477551020408163,
+      "top3_accuracy": 0.9772727272727273,
+      "malware_vs_benign_accuracy": 0.9090909090909091,
+      "file_accuracy": 0.8863636363636364,
+      "file_macro_f1": 0.7477551020408163
+    }
+  },
+  "latency_ms": {
+    "64": {
+      "binary": 0.3175683333332321,
+      "multiclass": 0.3118873333308632
+    },
+    "128": {
+      "binary": 0.36874000000049517,
+      "multiclass": 0.33423799999582116
+    },
+    "256": {
+      "binary": 0.3091449999980493,
+      "multiclass": 0.3763286666677838
+    }
+  }
+}

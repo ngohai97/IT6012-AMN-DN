@@ -1,0 +1,23 @@
+Started: 2026-12-18T19:05:41.018668+07:00
+Command: ['pcap_to_sessions.py', '--raw', 'data\\raw', '--out', 'data\\sessions.npz']
+Python: 3.11.1
+OS: Windows-10-10.0.26300-SP0
+
+MIN_TDP=3, N_TDP=5, KMAX=256, lọc phiên nền=bật, tối đa 1 phiên/file
+
+               số file  số phiên  số họ  tỉ lệ TLS  bị lọc: quá ngắn  bị lọc: phiên nền  bị lọc: vượt giới hạn/file
+AhMyth              18        12      1      0.000                 0                  0                           0
+AndroRAT             8         4      1      0.000                 0                  0                           0
+AndroidTester       12        11      1      0.000                 1                  0                           0
+Benign             102       102      1      0.245              3541               2774                       12094
+DroidJack           55        14      1      0.000                35                  0                           0
+Saefko              37        16      1      0.000                17                  0                           0
+SpyMAX              15        14      1      0.000                 1                  0                           0
+
+Số TDP mỗi phiên (đã giới hạn ở N_TDP):
+ntdp
+3     14
+4      3
+5    156
+
+Đã lưu 173 phiên, shape=(173, 5, 256) -> data\sessions.npz

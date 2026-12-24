@@ -1,0 +1,444 @@
+Started: 2026-12-18T19:06:46.444103+07:00
+Command: ['train.py', '--data', 'data\\sessions.npz', '--out', 'outputs']
+Python: 3.11.1
+OS: Windows-10-10.0.26300-SP0
+
+PyTorch 2.6.0+cu124 - thiết bị: cuda (NVIDIA GeForce RTX 3050 Ti Laptop GPU)
+Dữ liệu: (173, 5, 256), 173 file
+Mức nhãn đa lớp: category -> 7 lớp (Benign + 6 nhóm)
+Train: 129 phiên / 129 nhóm | Test: 44 phiên / 44 nhóm | Họ chưa biết: 0 phiên
+Số phiên / số file mỗi lớp:
+               train  test  file_train  file_test
+Benign            77    25          77         25
+AhMyth             9     3           9          3
+AndroidTester      8     3           8          3
+AndroRAT           3     1           3          1
+DroidJack         10     4          10          4
+Saefko            12     4          12          4
+SpyMAX            10     4          10          4
+
+=== A. Nhị phân, k=64 ===
+Epoch 1/50 - 0.3s - loss: 0.6998 - acc: 0.4660 - val_loss: 0.6168 - val_acc: 0.5769
+Epoch 2/50 - 0.0s - loss: 0.6420 - acc: 0.6019 - val_loss: 0.5838 - val_acc: 0.5769
+Epoch 3/50 - 0.0s - loss: 0.6219 - acc: 0.6214 - val_loss: 0.5719 - val_acc: 0.6923
+Epoch 4/50 - 0.0s - loss: 0.5797 - acc: 0.7379 - val_loss: 0.5737 - val_acc: 0.7308
+Epoch 5/50 - 0.0s - loss: 0.5487 - acc: 0.8252 - val_loss: 0.5335 - val_acc: 0.7308
+Epoch 6/50 - 0.0s - loss: 0.5281 - acc: 0.8447 - val_loss: 0.4933 - val_acc: 0.7308
+Epoch 7/50 - 0.0s - loss: 0.4760 - acc: 0.8350 - val_loss: 0.4753 - val_acc: 0.7692
+Epoch 8/50 - 0.0s - loss: 0.4508 - acc: 0.8738 - val_loss: 0.5056 - val_acc: 0.8462
+Epoch 9/50 - 0.0s - loss: 0.4434 - acc: 0.8544 - val_loss: 0.4555 - val_acc: 0.8077
+Epoch 10/50 - 0.0s - loss: 0.4065 - acc: 0.8641 - val_loss: 0.4228 - val_acc: 0.8077
+Epoch 11/50 - 0.0s - loss: 0.3921 - acc: 0.8738 - val_loss: 0.4479 - val_acc: 0.8462
+Epoch 12/50 - 0.0s - loss: 0.3313 - acc: 0.8738 - val_loss: 0.4763 - val_acc: 0.8077
+Epoch 13/50 - 0.0s - loss: 0.3426 - acc: 0.8641 - val_loss: 0.4057 - val_acc: 0.8077
+Epoch 14/50 - 0.0s - loss: 0.3066 - acc: 0.8835 - val_loss: 0.4014 - val_acc: 0.8077
+Epoch 15/50 - 0.0s - loss: 0.2642 - acc: 0.8932 - val_loss: 0.4388 - val_acc: 0.8462
+Epoch 16/50 - 0.0s - loss: 0.2600 - acc: 0.9029 - val_loss: 0.4245 - val_acc: 0.8462
+Epoch 17/50 - 0.0s - loss: 0.2264 - acc: 0.9223 - val_loss: 0.3780 - val_acc: 0.8077
+Epoch 18/50 - 0.0s - loss: 0.2259 - acc: 0.9223 - val_loss: 0.3764 - val_acc: 0.8462
+Epoch 19/50 - 0.0s - loss: 0.1911 - acc: 0.9223 - val_loss: 0.4057 - val_acc: 0.8846
+Epoch 20/50 - 0.0s - loss: 0.1675 - acc: 0.9709 - val_loss: 0.4123 - val_acc: 0.9231
+Epoch 21/50 - 0.0s - loss: 0.1655 - acc: 0.9612 - val_loss: 0.3730 - val_acc: 0.8462
+Epoch 22/50 - 0.0s - loss: 0.1657 - acc: 0.9515 - val_loss: 0.3773 - val_acc: 0.8462
+Epoch 23/50 - 0.0s - loss: 0.1241 - acc: 0.9806 - val_loss: 0.3946 - val_acc: 0.9231
+Epoch 24/50 - 0.0s - loss: 0.0920 - acc: 1.0000 - val_loss: 0.4416 - val_acc: 0.9231
+Epoch 25/50 - 0.0s - loss: 0.0953 - acc: 0.9903 - val_loss: 0.4114 - val_acc: 0.9231
+Epoch 26/50 - 0.0s - loss: 0.0779 - acc: 1.0000 - val_loss: 0.4078 - val_acc: 0.8462
+Epoch 27/50 - 0.0s - loss: 0.0765 - acc: 0.9903 - val_loss: 0.4168 - val_acc: 0.8462
+Epoch 28/50 - 0.0s - loss: 0.0575 - acc: 1.0000 - val_loss: 0.4298 - val_acc: 0.9231
+Epoch 29/50 - 0.0s - loss: 0.0466 - acc: 0.9903 - val_loss: 0.4514 - val_acc: 0.9231
+Epoch 30/50 - 0.0s - loss: 0.0441 - acc: 1.0000 - val_loss: 0.4496 - val_acc: 0.9231
+Epoch 31/50 - 0.0s - loss: 0.0427 - acc: 0.9903 - val_loss: 0.4469 - val_acc: 0.8846
+Epoch 32/50 - 0.0s - loss: 0.0310 - acc: 1.0000 - val_loss: 0.4550 - val_acc: 0.8846
+Epoch 33/50 - 0.0s - loss: 0.0251 - acc: 1.0000 - val_loss: 0.4698 - val_acc: 0.9231
+Epoch 34/50 - 0.0s - loss: 0.0243 - acc: 1.0000 - val_loss: 0.4973 - val_acc: 0.8846
+Epoch 35/50 - 0.0s - loss: 0.0177 - acc: 1.0000 - val_loss: 0.5105 - val_acc: 0.8846
+Epoch 36/50 - 0.0s - loss: 0.0149 - acc: 1.0000 - val_loss: 0.5114 - val_acc: 0.9231
+Epoch 37/50 - 0.0s - loss: 0.0198 - acc: 1.0000 - val_loss: 0.5120 - val_acc: 0.9231
+Epoch 38/50 - 0.0s - loss: 0.0106 - acc: 1.0000 - val_loss: 0.5252 - val_acc: 0.9231
+Epoch 39/50 - 0.0s - loss: 0.0106 - acc: 1.0000 - val_loss: 0.5507 - val_acc: 0.9231
+Epoch 40/50 - 0.0s - loss: 0.0077 - acc: 1.0000 - val_loss: 0.5883 - val_acc: 0.8846
+Epoch 41/50 - 0.0s - loss: 0.0088 - acc: 1.0000 - val_loss: 0.6137 - val_acc: 0.8846
+Epoch 42/50 - 0.0s - loss: 0.0076 - acc: 1.0000 - val_loss: 0.6205 - val_acc: 0.9231
+Epoch 43/50 - 0.0s - loss: 0.0041 - acc: 1.0000 - val_loss: 0.6241 - val_acc: 0.9231
+Epoch 44/50 - 0.0s - loss: 0.0053 - acc: 1.0000 - val_loss: 0.6329 - val_acc: 0.9231
+Epoch 45/50 - 0.0s - loss: 0.0059 - acc: 1.0000 - val_loss: 0.6534 - val_acc: 0.9231
+Epoch 46/50 - 0.0s - loss: 0.0038 - acc: 1.0000 - val_loss: 0.6833 - val_acc: 0.9231
+Epoch 47/50 - 0.0s - loss: 0.0024 - acc: 1.0000 - val_loss: 0.7153 - val_acc: 0.9231
+Epoch 48/50 - 0.0s - loss: 0.0025 - acc: 1.0000 - val_loss: 0.7482 - val_acc: 0.9231
+Epoch 49/50 - 0.0s - loss: 0.0026 - acc: 1.0000 - val_loss: 0.7694 - val_acc: 0.9231
+Epoch 50/50 - 0.0s - loss: 0.0031 - acc: 1.0000 - val_loss: 0.7732 - val_acc: 0.9231
+
+=== B. Đa lớp (7 lớp), k=64 ===
+Epoch 1/50 - 0.0s - loss: 1.9449 - acc: 0.0784 - val_loss: 1.7951 - val_acc: 0.5556
+Epoch 2/50 - 0.0s - loss: 1.8899 - acc: 0.5588 - val_loss: 1.6668 - val_acc: 0.5556
+Epoch 3/50 - 0.0s - loss: 1.8147 - acc: 0.6078 - val_loss: 1.5705 - val_acc: 0.5926
+Epoch 4/50 - 0.0s - loss: 1.7555 - acc: 0.5588 - val_loss: 1.5006 - val_acc: 0.6296
+Epoch 5/50 - 0.0s - loss: 1.7115 - acc: 0.5588 - val_loss: 1.4524 - val_acc: 0.6667
+Epoch 6/50 - 0.0s - loss: 1.6464 - acc: 0.5000 - val_loss: 1.4386 - val_acc: 0.7037
+Epoch 7/50 - 0.0s - loss: 1.5720 - acc: 0.5882 - val_loss: 1.3886 - val_acc: 0.7037
+Epoch 8/50 - 0.0s - loss: 1.4926 - acc: 0.5686 - val_loss: 1.3228 - val_acc: 0.7778
+Epoch 9/50 - 0.0s - loss: 1.4221 - acc: 0.5980 - val_loss: 1.2202 - val_acc: 0.7778
+Epoch 10/50 - 0.0s - loss: 1.4030 - acc: 0.7059 - val_loss: 1.1730 - val_acc: 0.7778
+Epoch 11/50 - 0.0s - loss: 1.2947 - acc: 0.7059 - val_loss: 1.1279 - val_acc: 0.7407
+Epoch 12/50 - 0.0s - loss: 1.2113 - acc: 0.7157 - val_loss: 1.1310 - val_acc: 0.7037
+Epoch 13/50 - 0.0s - loss: 1.0932 - acc: 0.7059 - val_loss: 1.0736 - val_acc: 0.7037
+Epoch 14/50 - 0.0s - loss: 1.0254 - acc: 0.7549 - val_loss: 1.0606 - val_acc: 0.7037
+Epoch 15/50 - 0.0s - loss: 0.9906 - acc: 0.6275 - val_loss: 1.0782 - val_acc: 0.7407
+Epoch 16/50 - 0.0s - loss: 0.9130 - acc: 0.6961 - val_loss: 1.0969 - val_acc: 0.7037
+Epoch 17/50 - 0.0s - loss: 0.9227 - acc: 0.6765 - val_loss: 1.0279 - val_acc: 0.7037
+Epoch 18/50 - 0.0s - loss: 0.8923 - acc: 0.7157 - val_loss: 0.9214 - val_acc: 0.7407
+Epoch 19/50 - 0.0s - loss: 0.7011 - acc: 0.7451 - val_loss: 0.8034 - val_acc: 0.7407
+Epoch 20/50 - 0.0s - loss: 0.6974 - acc: 0.7353 - val_loss: 0.7773 - val_acc: 0.7778
+Epoch 21/50 - 0.0s - loss: 0.7935 - acc: 0.6765 - val_loss: 0.8370 - val_acc: 0.8148
+Epoch 22/50 - 0.0s - loss: 0.6317 - acc: 0.6569 - val_loss: 0.8252 - val_acc: 0.8519
+Epoch 23/50 - 0.0s - loss: 0.5116 - acc: 0.7451 - val_loss: 0.6783 - val_acc: 0.8519
+Epoch 24/50 - 0.0s - loss: 0.4794 - acc: 0.8333 - val_loss: 0.5707 - val_acc: 0.8519
+Epoch 25/50 - 0.0s - loss: 0.4658 - acc: 0.8333 - val_loss: 0.5175 - val_acc: 0.8519
+Epoch 26/50 - 0.0s - loss: 0.4624 - acc: 0.8431 - val_loss: 0.5649 - val_acc: 0.8519
+Epoch 27/50 - 0.0s - loss: 0.4163 - acc: 0.8039 - val_loss: 0.6855 - val_acc: 0.7778
+Epoch 28/50 - 0.0s - loss: 0.3733 - acc: 0.7157 - val_loss: 0.5034 - val_acc: 0.8519
+Epoch 29/50 - 0.0s - loss: 0.3349 - acc: 0.8431 - val_loss: 0.3442 - val_acc: 0.8889
+Epoch 30/50 - 0.0s - loss: 0.2547 - acc: 0.9118 - val_loss: 0.3141 - val_acc: 0.8519
+Epoch 31/50 - 0.0s - loss: 0.2535 - acc: 0.9020 - val_loss: 0.3100 - val_acc: 0.8519
+Epoch 32/50 - 0.0s - loss: 0.2032 - acc: 0.8725 - val_loss: 0.3056 - val_acc: 0.8519
+Epoch 33/50 - 0.0s - loss: 0.2413 - acc: 0.8922 - val_loss: 0.3160 - val_acc: 0.8889
+Epoch 34/50 - 0.0s - loss: 0.1816 - acc: 0.9510 - val_loss: 0.3343 - val_acc: 0.8889
+Epoch 35/50 - 0.0s - loss: 0.2225 - acc: 0.8824 - val_loss: 0.3647 - val_acc: 0.8519
+Epoch 36/50 - 0.0s - loss: 0.1789 - acc: 0.8725 - val_loss: 0.2450 - val_acc: 0.9259
+Epoch 37/50 - 0.0s - loss: 0.1416 - acc: 0.9216 - val_loss: 0.1593 - val_acc: 0.9630
+Epoch 38/50 - 0.0s - loss: 0.1240 - acc: 0.9608 - val_loss: 0.1270 - val_acc: 0.9630
+Epoch 39/50 - 0.0s - loss: 0.1413 - acc: 0.9216 - val_loss: 0.1258 - val_acc: 0.9630
+Epoch 40/50 - 0.0s - loss: 0.1486 - acc: 0.9412 - val_loss: 0.1412 - val_acc: 0.9630
+Epoch 41/50 - 0.0s - loss: 0.1019 - acc: 0.9608 - val_loss: 0.1690 - val_acc: 0.9259
+Epoch 42/50 - 0.0s - loss: 0.1029 - acc: 0.9314 - val_loss: 0.2110 - val_acc: 0.9259
+Epoch 43/50 - 0.0s - loss: 0.0967 - acc: 0.9314 - val_loss: 0.2064 - val_acc: 0.9630
+Epoch 44/50 - 0.0s - loss: 0.1038 - acc: 0.9118 - val_loss: 0.1322 - val_acc: 0.9630
+Epoch 45/50 - 0.0s - loss: 0.0501 - acc: 0.9706 - val_loss: 0.0887 - val_acc: 1.0000
+Epoch 46/50 - 0.0s - loss: 0.0728 - acc: 0.9608 - val_loss: 0.0704 - val_acc: 1.0000
+Epoch 47/50 - 0.0s - loss: 0.0758 - acc: 0.9608 - val_loss: 0.0685 - val_acc: 1.0000
+Epoch 48/50 - 0.0s - loss: 0.0581 - acc: 0.9804 - val_loss: 0.0727 - val_acc: 1.0000
+Epoch 49/50 - 0.0s - loss: 0.0668 - acc: 0.9706 - val_loss: 0.0852 - val_acc: 1.0000
+Epoch 50/50 - 0.0s - loss: 0.0713 - acc: 0.9706 - val_loss: 0.1040 - val_acc: 0.9630
+Kết quả: {'accuracy': 0.8864, 'macro_f1': 0.7411, 'top3_accuracy': 0.9773, 'malware_vs_benign_accuracy': 0.9091, 'file_accuracy': 0.8864, 'file_macro_f1': 0.7411}
+Thời gian k=64 (ms/phiên): {'binary': 0.3175683333332321, 'multiclass': 0.3118873333308632}
+
+=== A. Nhị phân, k=128 ===
+Epoch 1/50 - 0.0s - loss: 0.7078 - acc: 0.3495 - val_loss: 0.5938 - val_acc: 0.5769
+Epoch 2/50 - 0.0s - loss: 0.6388 - acc: 0.6019 - val_loss: 0.5805 - val_acc: 0.5769
+Epoch 3/50 - 0.0s - loss: 0.6112 - acc: 0.6408 - val_loss: 0.5834 - val_acc: 0.6923
+Epoch 4/50 - 0.0s - loss: 0.5888 - acc: 0.7864 - val_loss: 0.5620 - val_acc: 0.7308
+Epoch 5/50 - 0.0s - loss: 0.5672 - acc: 0.8447 - val_loss: 0.5275 - val_acc: 0.7308
+Epoch 6/50 - 0.0s - loss: 0.5203 - acc: 0.8544 - val_loss: 0.5032 - val_acc: 0.7308
+Epoch 7/50 - 0.0s - loss: 0.4944 - acc: 0.8544 - val_loss: 0.4929 - val_acc: 0.8077
+Epoch 8/50 - 0.0s - loss: 0.4280 - acc: 0.8544 - val_loss: 0.4838 - val_acc: 0.8077
+Epoch 9/50 - 0.0s - loss: 0.4242 - acc: 0.8544 - val_loss: 0.4622 - val_acc: 0.8077
+Epoch 10/50 - 0.0s - loss: 0.3828 - acc: 0.8641 - val_loss: 0.4626 - val_acc: 0.8462
+Epoch 11/50 - 0.0s - loss: 0.3410 - acc: 0.8641 - val_loss: 0.4830 - val_acc: 0.8462
+Epoch 12/50 - 0.0s - loss: 0.3204 - acc: 0.9223 - val_loss: 0.4348 - val_acc: 0.8077
+Epoch 13/50 - 0.0s - loss: 0.2880 - acc: 0.8932 - val_loss: 0.4459 - val_acc: 0.8462
+Epoch 14/50 - 0.0s - loss: 0.2735 - acc: 0.9029 - val_loss: 0.5821 - val_acc: 0.8462
+Epoch 15/50 - 0.0s - loss: 0.2917 - acc: 0.8932 - val_loss: 0.4558 - val_acc: 0.8462
+Epoch 16/50 - 0.0s - loss: 0.2459 - acc: 0.9417 - val_loss: 0.4575 - val_acc: 0.8077
+Epoch 17/50 - 0.0s - loss: 0.2097 - acc: 0.9029 - val_loss: 0.5023 - val_acc: 0.8846
+Epoch 18/50 - 0.0s - loss: 0.1742 - acc: 0.9515 - val_loss: 0.6279 - val_acc: 0.8846
+Epoch 19/50 - 0.0s - loss: 0.2081 - acc: 0.9126 - val_loss: 0.5418 - val_acc: 0.8846
+Epoch 20/50 - 0.0s - loss: 0.1275 - acc: 0.9417 - val_loss: 0.5200 - val_acc: 0.8077
+Epoch 21/50 - 0.0s - loss: 0.1512 - acc: 0.9612 - val_loss: 0.5384 - val_acc: 0.8462
+Epoch 22/50 - 0.0s - loss: 0.1261 - acc: 0.9709 - val_loss: 0.6065 - val_acc: 0.8846
+Epoch 23/50 - 0.0s - loss: 0.1008 - acc: 0.9806 - val_loss: 0.6623 - val_acc: 0.8846
+Epoch 24/50 - 0.0s - loss: 0.0955 - acc: 0.9903 - val_loss: 0.6263 - val_acc: 0.8846
+Epoch 25/50 - 0.0s - loss: 0.0734 - acc: 1.0000 - val_loss: 0.6148 - val_acc: 0.8846
+Epoch 26/50 - 0.0s - loss: 0.0706 - acc: 0.9806 - val_loss: 0.6405 - val_acc: 0.8846
+Epoch 27/50 - 0.0s - loss: 0.0478 - acc: 0.9903 - val_loss: 0.6966 - val_acc: 0.8846
+Epoch 28/50 - 0.0s - loss: 0.0405 - acc: 1.0000 - val_loss: 0.7746 - val_acc: 0.8846
+Epoch 29/50 - 0.0s - loss: 0.0450 - acc: 1.0000 - val_loss: 0.8042 - val_acc: 0.8846
+Epoch 30/50 - 0.0s - loss: 0.0454 - acc: 1.0000 - val_loss: 0.7699 - val_acc: 0.8846
+Epoch 31/50 - 0.0s - loss: 0.0219 - acc: 1.0000 - val_loss: 0.7589 - val_acc: 0.8462
+Epoch 32/50 - 0.0s - loss: 0.0245 - acc: 1.0000 - val_loss: 0.7817 - val_acc: 0.8462
+Epoch 33/50 - 0.0s - loss: 0.0336 - acc: 0.9903 - val_loss: 0.8413 - val_acc: 0.8846
+Epoch 34/50 - 0.0s - loss: 0.0160 - acc: 1.0000 - val_loss: 0.9532 - val_acc: 0.8846
+Epoch 35/50 - 0.0s - loss: 0.0191 - acc: 1.0000 - val_loss: 1.0007 - val_acc: 0.8846
+Epoch 36/50 - 0.0s - loss: 0.0178 - acc: 1.0000 - val_loss: 0.9633 - val_acc: 0.8846
+Epoch 37/50 - 0.0s - loss: 0.0148 - acc: 1.0000 - val_loss: 0.8897 - val_acc: 0.8846
+Epoch 38/50 - 0.0s - loss: 0.0101 - acc: 1.0000 - val_loss: 0.8532 - val_acc: 0.8846
+Epoch 39/50 - 0.0s - loss: 0.0101 - acc: 1.0000 - val_loss: 0.8465 - val_acc: 0.8846
+Epoch 40/50 - 0.0s - loss: 0.0101 - acc: 1.0000 - val_loss: 0.8521 - val_acc: 0.8846
+Epoch 41/50 - 0.0s - loss: 0.0060 - acc: 1.0000 - val_loss: 0.8676 - val_acc: 0.8846
+Epoch 42/50 - 0.0s - loss: 0.0058 - acc: 1.0000 - val_loss: 0.8969 - val_acc: 0.8846
+Epoch 43/50 - 0.0s - loss: 0.0043 - acc: 1.0000 - val_loss: 0.9332 - val_acc: 0.8846
+Epoch 44/50 - 0.0s - loss: 0.0031 - acc: 1.0000 - val_loss: 0.9692 - val_acc: 0.8846
+Epoch 45/50 - 0.0s - loss: 0.0050 - acc: 1.0000 - val_loss: 0.9850 - val_acc: 0.8846
+Epoch 46/50 - 0.0s - loss: 0.0062 - acc: 1.0000 - val_loss: 0.9738 - val_acc: 0.8846
+Epoch 47/50 - 0.0s - loss: 0.0049 - acc: 1.0000 - val_loss: 0.9440 - val_acc: 0.8846
+Epoch 48/50 - 0.0s - loss: 0.0027 - acc: 1.0000 - val_loss: 0.9230 - val_acc: 0.8846
+Epoch 49/50 - 0.0s - loss: 0.0033 - acc: 1.0000 - val_loss: 0.9219 - val_acc: 0.9231
+Epoch 50/50 - 0.0s - loss: 0.0032 - acc: 1.0000 - val_loss: 0.9314 - val_acc: 0.9231
+
+=== B. Đa lớp (7 lớp), k=128 ===
+Epoch 1/50 - 0.0s - loss: 1.9518 - acc: 0.2059 - val_loss: 1.5994 - val_acc: 0.5556
+Epoch 2/50 - 0.0s - loss: 1.8266 - acc: 0.5980 - val_loss: 1.3909 - val_acc: 0.5556
+Epoch 3/50 - 0.0s - loss: 1.7697 - acc: 0.6078 - val_loss: 1.3724 - val_acc: 0.6296
+Epoch 4/50 - 0.0s - loss: 1.6911 - acc: 0.5294 - val_loss: 1.4493 - val_acc: 0.4815
+Epoch 5/50 - 0.0s - loss: 1.6162 - acc: 0.4510 - val_loss: 1.4318 - val_acc: 0.5556
+Epoch 6/50 - 0.0s - loss: 1.5942 - acc: 0.5098 - val_loss: 1.3933 - val_acc: 0.5926
+Epoch 7/50 - 0.0s - loss: 1.3936 - acc: 0.6078 - val_loss: 1.2137 - val_acc: 0.8519
+Epoch 8/50 - 0.0s - loss: 1.3280 - acc: 0.6373 - val_loss: 1.0320 - val_acc: 0.8148
+Epoch 9/50 - 0.0s - loss: 1.2187 - acc: 0.7647 - val_loss: 1.0179 - val_acc: 0.8148
+Epoch 10/50 - 0.0s - loss: 1.1738 - acc: 0.7157 - val_loss: 1.0787 - val_acc: 0.7037
+Epoch 11/50 - 0.0s - loss: 1.1017 - acc: 0.6275 - val_loss: 1.0832 - val_acc: 0.7037
+Epoch 12/50 - 0.0s - loss: 0.9414 - acc: 0.6275 - val_loss: 0.9233 - val_acc: 0.7778
+Epoch 13/50 - 0.0s - loss: 0.8479 - acc: 0.6569 - val_loss: 0.7189 - val_acc: 0.7778
+Epoch 14/50 - 0.0s - loss: 0.8542 - acc: 0.7647 - val_loss: 0.6923 - val_acc: 0.8519
+Epoch 15/50 - 0.0s - loss: 0.7953 - acc: 0.7549 - val_loss: 0.8459 - val_acc: 0.7778
+Epoch 16/50 - 0.0s - loss: 0.6743 - acc: 0.6373 - val_loss: 0.7274 - val_acc: 0.8519
+Epoch 17/50 - 0.0s - loss: 0.5524 - acc: 0.6961 - val_loss: 0.5283 - val_acc: 0.8889
+Epoch 18/50 - 0.0s - loss: 0.5524 - acc: 0.7745 - val_loss: 0.5042 - val_acc: 0.9259
+Epoch 19/50 - 0.0s - loss: 0.5088 - acc: 0.8137 - val_loss: 0.4900 - val_acc: 0.9259
+Epoch 20/50 - 0.0s - loss: 0.5477 - acc: 0.7843 - val_loss: 0.4909 - val_acc: 0.9259
+Epoch 21/50 - 0.0s - loss: 0.4681 - acc: 0.7647 - val_loss: 0.4827 - val_acc: 0.8889
+Epoch 22/50 - 0.0s - loss: 0.3839 - acc: 0.7255 - val_loss: 0.3481 - val_acc: 0.9259
+Epoch 23/50 - 0.0s - loss: 0.3307 - acc: 0.8725 - val_loss: 0.3083 - val_acc: 0.9259
+Epoch 24/50 - 0.0s - loss: 0.2820 - acc: 0.8725 - val_loss: 0.3316 - val_acc: 0.9259
+Epoch 25/50 - 0.0s - loss: 0.2853 - acc: 0.9118 - val_loss: 0.3966 - val_acc: 0.9259
+Epoch 26/50 - 0.0s - loss: 0.2301 - acc: 0.8725 - val_loss: 0.3935 - val_acc: 0.9259
+Epoch 27/50 - 0.0s - loss: 0.2068 - acc: 0.8529 - val_loss: 0.2839 - val_acc: 0.9259
+Epoch 28/50 - 0.0s - loss: 0.2056 - acc: 0.9118 - val_loss: 0.2091 - val_acc: 0.9259
+Epoch 29/50 - 0.0s - loss: 0.1794 - acc: 0.9020 - val_loss: 0.1717 - val_acc: 0.9259
+Epoch 30/50 - 0.0s - loss: 0.2072 - acc: 0.9020 - val_loss: 0.1875 - val_acc: 0.9259
+Epoch 31/50 - 0.0s - loss: 0.1427 - acc: 0.9118 - val_loss: 0.2415 - val_acc: 0.9259
+Epoch 32/50 - 0.0s - loss: 0.1047 - acc: 0.9118 - val_loss: 0.2564 - val_acc: 0.9259
+Epoch 33/50 - 0.0s - loss: 0.1318 - acc: 0.8922 - val_loss: 0.2320 - val_acc: 0.9259
+Epoch 34/50 - 0.0s - loss: 0.1132 - acc: 0.9510 - val_loss: 0.1867 - val_acc: 0.9259
+Epoch 35/50 - 0.0s - loss: 0.0795 - acc: 0.9412 - val_loss: 0.1418 - val_acc: 0.9630
+Epoch 36/50 - 0.0s - loss: 0.0856 - acc: 0.9608 - val_loss: 0.1196 - val_acc: 0.9630
+Epoch 37/50 - 0.0s - loss: 0.1185 - acc: 0.9216 - val_loss: 0.1115 - val_acc: 0.9630
+Epoch 38/50 - 0.0s - loss: 0.0686 - acc: 0.9314 - val_loss: 0.1130 - val_acc: 0.9630
+Epoch 39/50 - 0.0s - loss: 0.0860 - acc: 0.9706 - val_loss: 0.1252 - val_acc: 0.9259
+Epoch 40/50 - 0.0s - loss: 0.0600 - acc: 0.9706 - val_loss: 0.1395 - val_acc: 0.9259
+Epoch 41/50 - 0.0s - loss: 0.0522 - acc: 0.9706 - val_loss: 0.1470 - val_acc: 0.9259
+Epoch 42/50 - 0.0s - loss: 0.0773 - acc: 0.9412 - val_loss: 0.1376 - val_acc: 0.9259
+Epoch 43/50 - 0.0s - loss: 0.0467 - acc: 0.9510 - val_loss: 0.1214 - val_acc: 0.9259
+Epoch 44/50 - 0.0s - loss: 0.0464 - acc: 0.9804 - val_loss: 0.1144 - val_acc: 0.9630
+Epoch 45/50 - 0.0s - loss: 0.0541 - acc: 0.9706 - val_loss: 0.1124 - val_acc: 0.9630
+Epoch 46/50 - 0.0s - loss: 0.0367 - acc: 0.9804 - val_loss: 0.1103 - val_acc: 0.9630
+Epoch 47/50 - 0.0s - loss: 0.0433 - acc: 1.0000 - val_loss: 0.1075 - val_acc: 0.9630
+Epoch 48/50 - 0.0s - loss: 0.0186 - acc: 1.0000 - val_loss: 0.1068 - val_acc: 0.9630
+Epoch 49/50 - 0.0s - loss: 0.0246 - acc: 0.9902 - val_loss: 0.1075 - val_acc: 0.9630
+Epoch 50/50 - 0.0s - loss: 0.0201 - acc: 0.9902 - val_loss: 0.1079 - val_acc: 0.9630
+Kết quả: {'accuracy': 0.9091, 'macro_f1': 0.7635, 'top3_accuracy': 0.9545, 'malware_vs_benign_accuracy': 0.9318, 'file_accuracy': 0.9091, 'file_macro_f1': 0.7635}
+Thời gian k=128 (ms/phiên): {'binary': 0.36874000000049517, 'multiclass': 0.33423799999582116}
+
+=== A. Nhị phân, k=256 ===
+Epoch 1/50 - 0.0s - loss: 0.6847 - acc: 0.5728 - val_loss: 0.5888 - val_acc: 0.5769
+Epoch 2/50 - 0.0s - loss: 0.7462 - acc: 0.6019 - val_loss: 0.5771 - val_acc: 0.6154
+Epoch 3/50 - 0.0s - loss: 0.6097 - acc: 0.7379 - val_loss: 0.6260 - val_acc: 0.8077
+Epoch 4/50 - 0.0s - loss: 0.6028 - acc: 0.7767 - val_loss: 0.5806 - val_acc: 0.7692
+Epoch 5/50 - 0.0s - loss: 0.5724 - acc: 0.8252 - val_loss: 0.5259 - val_acc: 0.7692
+Epoch 6/50 - 0.0s - loss: 0.5289 - acc: 0.8544 - val_loss: 0.4897 - val_acc: 0.7692
+Epoch 7/50 - 0.0s - loss: 0.4998 - acc: 0.8350 - val_loss: 0.4694 - val_acc: 0.7692
+Epoch 8/50 - 0.0s - loss: 0.4478 - acc: 0.8350 - val_loss: 0.4678 - val_acc: 0.8462
+Epoch 9/50 - 0.0s - loss: 0.4359 - acc: 0.8252 - val_loss: 0.4696 - val_acc: 0.8462
+Epoch 10/50 - 0.0s - loss: 0.4135 - acc: 0.8252 - val_loss: 0.4499 - val_acc: 0.8462
+Epoch 11/50 - 0.0s - loss: 0.3865 - acc: 0.8350 - val_loss: 0.4486 - val_acc: 0.8462
+Epoch 12/50 - 0.0s - loss: 0.3361 - acc: 0.8641 - val_loss: 0.4640 - val_acc: 0.8462
+Epoch 13/50 - 0.0s - loss: 0.3117 - acc: 0.8544 - val_loss: 0.4817 - val_acc: 0.8462
+Epoch 14/50 - 0.0s - loss: 0.2852 - acc: 0.8932 - val_loss: 0.4797 - val_acc: 0.8462
+Epoch 15/50 - 0.0s - loss: 0.2624 - acc: 0.9029 - val_loss: 0.5255 - val_acc: 0.8462
+Epoch 16/50 - 0.0s - loss: 0.2345 - acc: 0.9223 - val_loss: 0.6191 - val_acc: 0.8846
+Epoch 17/50 - 0.0s - loss: 0.1978 - acc: 0.9320 - val_loss: 0.6580 - val_acc: 0.8846
+Epoch 18/50 - 0.0s - loss: 0.2114 - acc: 0.9417 - val_loss: 0.6464 - val_acc: 0.8462
+Epoch 19/50 - 0.0s - loss: 0.1504 - acc: 0.9515 - val_loss: 0.6822 - val_acc: 0.8077
+Epoch 20/50 - 0.0s - loss: 0.1651 - acc: 0.9515 - val_loss: 0.7763 - val_acc: 0.8846
+Epoch 21/50 - 0.0s - loss: 0.1452 - acc: 0.9417 - val_loss: 0.8177 - val_acc: 0.8462
+Epoch 22/50 - 0.0s - loss: 0.1276 - acc: 0.9709 - val_loss: 0.7421 - val_acc: 0.8077
+Epoch 23/50 - 0.0s - loss: 0.1209 - acc: 0.9612 - val_loss: 0.7431 - val_acc: 0.8077
+Epoch 24/50 - 0.0s - loss: 0.1067 - acc: 0.9709 - val_loss: 0.7870 - val_acc: 0.8462
+Epoch 25/50 - 0.0s - loss: 0.0689 - acc: 1.0000 - val_loss: 0.8410 - val_acc: 0.8077
+Epoch 26/50 - 0.0s - loss: 0.0671 - acc: 1.0000 - val_loss: 0.8233 - val_acc: 0.8462
+Epoch 27/50 - 0.0s - loss: 0.0514 - acc: 1.0000 - val_loss: 0.8259 - val_acc: 0.8077
+Epoch 28/50 - 0.0s - loss: 0.0476 - acc: 1.0000 - val_loss: 0.8634 - val_acc: 0.8077
+Epoch 29/50 - 0.0s - loss: 0.0333 - acc: 1.0000 - val_loss: 0.9123 - val_acc: 0.8462
+Epoch 30/50 - 0.0s - loss: 0.0294 - acc: 1.0000 - val_loss: 0.9842 - val_acc: 0.8462
+Epoch 31/50 - 0.0s - loss: 0.0277 - acc: 1.0000 - val_loss: 0.9828 - val_acc: 0.8462
+Epoch 32/50 - 0.0s - loss: 0.0158 - acc: 1.0000 - val_loss: 0.9939 - val_acc: 0.8077
+Epoch 33/50 - 0.0s - loss: 0.0211 - acc: 1.0000 - val_loss: 1.0308 - val_acc: 0.8462
+Epoch 34/50 - 0.0s - loss: 0.0129 - acc: 1.0000 - val_loss: 1.0822 - val_acc: 0.8462
+Epoch 35/50 - 0.0s - loss: 0.0113 - acc: 1.0000 - val_loss: 1.1052 - val_acc: 0.8462
+Epoch 36/50 - 0.0s - loss: 0.0107 - acc: 1.0000 - val_loss: 1.0762 - val_acc: 0.8077
+Epoch 37/50 - 0.0s - loss: 0.0093 - acc: 1.0000 - val_loss: 1.0773 - val_acc: 0.8077
+Epoch 38/50 - 0.0s - loss: 0.0035 - acc: 1.0000 - val_loss: 1.0893 - val_acc: 0.8077
+Epoch 39/50 - 0.0s - loss: 0.0056 - acc: 1.0000 - val_loss: 1.1080 - val_acc: 0.8077
+Epoch 40/50 - 0.0s - loss: 0.0072 - acc: 1.0000 - val_loss: 1.1354 - val_acc: 0.8077
+Epoch 41/50 - 0.0s - loss: 0.0026 - acc: 1.0000 - val_loss: 1.1864 - val_acc: 0.8462
+Epoch 42/50 - 0.0s - loss: 0.0032 - acc: 1.0000 - val_loss: 1.2365 - val_acc: 0.8462
+Epoch 43/50 - 0.0s - loss: 0.0046 - acc: 1.0000 - val_loss: 1.2437 - val_acc: 0.8846
+Epoch 44/50 - 0.0s - loss: 0.0042 - acc: 1.0000 - val_loss: 1.2214 - val_acc: 0.8462
+Epoch 45/50 - 0.0s - loss: 0.0018 - acc: 1.0000 - val_loss: 1.2203 - val_acc: 0.8077
+Epoch 46/50 - 0.0s - loss: 0.0016 - acc: 1.0000 - val_loss: 1.2301 - val_acc: 0.8077
+Epoch 47/50 - 0.0s - loss: 0.0018 - acc: 1.0000 - val_loss: 1.2448 - val_acc: 0.8077
+Epoch 48/50 - 0.0s - loss: 0.0027 - acc: 1.0000 - val_loss: 1.2562 - val_acc: 0.8077
+Epoch 49/50 - 0.0s - loss: 0.0023 - acc: 1.0000 - val_loss: 1.2801 - val_acc: 0.8077
+Epoch 50/50 - 0.0s - loss: 0.0035 - acc: 1.0000 - val_loss: 1.3036 - val_acc: 0.8077
+
+=== B. Đa lớp (7 lớp), k=256 ===
+Epoch 1/50 - 0.0s - loss: 1.9447 - acc: 0.2059 - val_loss: 1.6100 - val_acc: 0.5556
+Epoch 2/50 - 0.0s - loss: 1.8065 - acc: 0.3824 - val_loss: 1.3554 - val_acc: 0.5926
+Epoch 3/50 - 0.0s - loss: 1.7181 - acc: 0.5588 - val_loss: 1.3370 - val_acc: 0.5926
+Epoch 4/50 - 0.0s - loss: 1.5662 - acc: 0.5588 - val_loss: 1.3232 - val_acc: 0.7037
+Epoch 5/50 - 0.0s - loss: 1.4359 - acc: 0.5392 - val_loss: 1.1870 - val_acc: 0.7037
+Epoch 6/50 - 0.0s - loss: 1.3356 - acc: 0.5686 - val_loss: 1.0163 - val_acc: 0.7778
+Epoch 7/50 - 0.0s - loss: 1.1747 - acc: 0.6961 - val_loss: 0.9629 - val_acc: 0.7407
+Epoch 8/50 - 0.0s - loss: 1.1614 - acc: 0.5980 - val_loss: 1.2027 - val_acc: 0.6296
+Epoch 9/50 - 0.0s - loss: 1.0659 - acc: 0.5098 - val_loss: 1.0500 - val_acc: 0.7778
+Epoch 10/50 - 0.0s - loss: 0.9537 - acc: 0.5490 - val_loss: 0.8471 - val_acc: 0.8148
+Epoch 11/50 - 0.0s - loss: 0.9117 - acc: 0.6961 - val_loss: 0.7558 - val_acc: 0.8148
+Epoch 12/50 - 0.0s - loss: 0.8225 - acc: 0.6765 - val_loss: 0.9296 - val_acc: 0.7037
+Epoch 13/50 - 0.0s - loss: 0.6334 - acc: 0.5784 - val_loss: 0.9436 - val_acc: 0.8148
+Epoch 14/50 - 0.0s - loss: 0.6394 - acc: 0.5882 - val_loss: 0.7822 - val_acc: 0.8148
+Epoch 15/50 - 0.0s - loss: 0.6429 - acc: 0.7451 - val_loss: 0.6672 - val_acc: 0.8519
+Epoch 16/50 - 0.0s - loss: 0.4802 - acc: 0.8627 - val_loss: 0.6216 - val_acc: 0.8148
+Epoch 17/50 - 0.0s - loss: 0.4416 - acc: 0.8039 - val_loss: 0.6293 - val_acc: 0.8519
+Epoch 18/50 - 0.0s - loss: 0.3920 - acc: 0.8235 - val_loss: 0.6493 - val_acc: 0.8519
+Epoch 19/50 - 0.0s - loss: 0.3522 - acc: 0.8235 - val_loss: 0.6728 - val_acc: 0.8148
+Epoch 20/50 - 0.0s - loss: 0.2934 - acc: 0.8333 - val_loss: 0.7725 - val_acc: 0.8148
+Epoch 21/50 - 0.0s - loss: 0.2628 - acc: 0.8235 - val_loss: 0.7431 - val_acc: 0.8148
+Epoch 22/50 - 0.0s - loss: 0.2451 - acc: 0.8922 - val_loss: 0.5753 - val_acc: 0.8519
+Epoch 23/50 - 0.0s - loss: 0.1767 - acc: 0.9412 - val_loss: 0.4761 - val_acc: 0.8519
+Epoch 24/50 - 0.0s - loss: 0.1999 - acc: 0.9216 - val_loss: 0.4632 - val_acc: 0.8519
+Epoch 25/50 - 0.0s - loss: 0.1881 - acc: 0.9020 - val_loss: 0.4751 - val_acc: 0.8519
+Epoch 26/50 - 0.0s - loss: 0.2011 - acc: 0.8431 - val_loss: 0.4202 - val_acc: 0.8519
+Epoch 27/50 - 0.0s - loss: 0.1259 - acc: 0.9020 - val_loss: 0.3747 - val_acc: 0.8889
+Epoch 28/50 - 0.0s - loss: 0.1122 - acc: 0.9412 - val_loss: 0.3504 - val_acc: 0.8889
+Epoch 29/50 - 0.0s - loss: 0.1324 - acc: 0.9216 - val_loss: 0.3526 - val_acc: 0.8889
+Epoch 30/50 - 0.0s - loss: 0.1625 - acc: 0.9118 - val_loss: 0.3607 - val_acc: 0.8889
+Epoch 31/50 - 0.0s - loss: 0.0814 - acc: 0.9608 - val_loss: 0.3774 - val_acc: 0.8889
+Epoch 32/50 - 0.0s - loss: 0.0857 - acc: 0.9608 - val_loss: 0.3980 - val_acc: 0.8889
+Epoch 33/50 - 0.0s - loss: 0.0769 - acc: 0.9510 - val_loss: 0.3988 - val_acc: 0.8889
+Epoch 34/50 - 0.0s - loss: 0.0859 - acc: 0.9510 - val_loss: 0.3677 - val_acc: 0.8889
+Epoch 35/50 - 0.0s - loss: 0.0658 - acc: 0.9412 - val_loss: 0.3378 - val_acc: 0.8889
+Epoch 36/50 - 0.0s - loss: 0.0716 - acc: 0.9706 - val_loss: 0.3405 - val_acc: 0.8889
+Epoch 37/50 - 0.0s - loss: 0.0612 - acc: 0.9412 - val_loss: 0.3397 - val_acc: 0.8889
+Epoch 38/50 - 0.0s - loss: 0.0769 - acc: 0.9608 - val_loss: 0.3465 - val_acc: 0.8889
+Epoch 39/50 - 0.0s - loss: 0.0451 - acc: 0.9608 - val_loss: 0.3593 - val_acc: 0.8889
+Epoch 40/50 - 0.0s - loss: 0.0355 - acc: 0.9902 - val_loss: 0.3731 - val_acc: 0.8889
+Epoch 41/50 - 0.0s - loss: 0.0392 - acc: 0.9706 - val_loss: 0.3945 - val_acc: 0.8889
+Epoch 42/50 - 0.0s - loss: 0.0394 - acc: 0.9804 - val_loss: 0.4158 - val_acc: 0.8889
+Epoch 43/50 - 0.0s - loss: 0.0360 - acc: 0.9902 - val_loss: 0.4462 - val_acc: 0.8519
+Epoch 44/50 - 0.0s - loss: 0.0222 - acc: 0.9804 - val_loss: 0.4562 - val_acc: 0.8519
+Epoch 45/50 - 0.0s - loss: 0.0284 - acc: 0.9706 - val_loss: 0.4466 - val_acc: 0.8889
+Epoch 46/50 - 0.0s - loss: 0.0347 - acc: 0.9706 - val_loss: 0.4200 - val_acc: 0.8889
+Epoch 47/50 - 0.0s - loss: 0.0188 - acc: 0.9804 - val_loss: 0.4006 - val_acc: 0.8889
+Epoch 48/50 - 0.0s - loss: 0.0217 - acc: 0.9706 - val_loss: 0.3836 - val_acc: 0.8889
+Epoch 49/50 - 0.0s - loss: 0.0130 - acc: 0.9902 - val_loss: 0.3695 - val_acc: 0.8889
+Epoch 50/50 - 0.0s - loss: 0.0173 - acc: 0.9804 - val_loss: 0.3664 - val_acc: 0.8889
+Kết quả: {'accuracy': 0.8864, 'macro_f1': 0.7478, 'top3_accuracy': 0.9773, 'malware_vs_benign_accuracy': 0.9091, 'file_accuracy': 0.8864, 'file_macro_f1': 0.7478}
+Thời gian k=256 (ms/phiên): {'binary': 0.3091449999980493, 'multiclass': 0.3763286666677838}
+
+[bỏ qua thí nghiệm D] không có phiên của họ chưa biết hoặc không có Benign trong tập test
+
+TÓM TẮT:
+{
+  "framework": "PyTorch 2.6.0+cu124",
+  "device": "cuda (NVIDIA GeForce RTX 3050 Ti Laptop GPU)",
+  "label_level": "category",
+  "n_classes": 7,
+  "group_by": "file",
+  "n_train": 129,
+  "n_test": 44,
+  "n_train_groups": 129,
+  "n_test_groups": 44,
+  "n_unknown": 0,
+  "epochs": 50,
+  "preprocessing": {
+    "n_tdp": 5,
+    "kmax": 256,
+    "min_tdp": 3,
+    "bg_filter": true
+  },
+  "binary": {
+    "64": {
+      "accuracy": 0.9318181818181818,
+      "macro_f1": 0.9300476947535772,
+      "file_accuracy": 0.9318181818181818,
+      "file_macro_f1": 0.9300476947535772
+    },
+    "128": {
+      "accuracy": 0.9318181818181818,
+      "macro_f1": 0.9300476947535772,
+      "file_accuracy": 0.9318181818181818,
+      "file_macro_f1": 0.9300476947535772
+    },
+    "256": {
+      "accuracy": 0.9090909090909091,
+      "macro_f1": 0.905982905982906,
+      "file_accuracy": 0.9090909090909091,
+      "file_macro_f1": 0.905982905982906
+    }
+  },
+  "multiclass": {
+    "64": {
+      "accuracy": 0.8863636363636364,
+      "macro_f1": 0.7410518053375196,
+      "top3_accuracy": 0.9772727272727273,
+      "malware_vs_benign_accuracy": 0.9090909090909091,
+      "file_accuracy": 0.8863636363636364,
+      "file_macro_f1": 0.7410518053375196
+    },
+    "128": {
+      "accuracy": 0.9090909090909091,
+      "macro_f1": 0.7634787248232626,
+      "top3_accuracy": 0.9545454545454546,
+      "malware_vs_benign_accuracy": 0.9318181818181818,
+      "file_accuracy": 0.9090909090909091,
+      "file_macro_f1": 0.7634787248232626
+    },
+    "256": {
+      "accuracy": 0.8863636363636364,
+      "macro_f1": 0.7477551020408163,
+      "top3_accuracy": 0.9772727272727273,
+      "malware_vs_benign_accuracy": 0.9090909090909091,
+      "file_accuracy": 0.8863636363636364,
+      "file_macro_f1": 0.7477551020408163
+    }
+  },
+  "latency_ms": {
+    "64": {
+      "binary": 0.3175683333332321,
+      "multiclass": 0.3118873333308632
+    },
+    "128": {
+      "binary": 0.36874000000049517,
+      "multiclass": 0.33423799999582116
+    },
+    "256": {
+      "binary": 0.3091449999980493,
+      "multiclass": 0.3763286666677838
+    }
+  }
+}
+
+Bảng 2 - nhị phân:
+              64                                128                               256                        
+        Precision  Recall      F1 Support Precision  Recall      F1 Support Precision  Recall      F1 Support
+Benign     0.9231  0.9600  0.9412    25.0    0.9231  0.9600  0.9412    25.0    0.8889  0.9600  0.9231    25.0
+Malware    0.9444  0.8947  0.9189    19.0    0.9444  0.8947  0.9189    19.0    0.9412  0.8421  0.8889    19.0
+
+Bảng 3 - đa lớp:
+                    64                                128                               256                        
+              Precision  Recall      F1 Support Precision  Recall      F1 Support Precision  Recall      F1 Support
+Benign           0.8889  0.9600  0.9231    25.0    0.9231  0.9600  0.9412    25.0    0.9200  0.9200  0.9200    25.0
+AhMyth           0.7500  1.0000  0.8571     3.0    0.7500  1.0000  0.8571     3.0    0.7500  1.0000  0.8571     3.0
+AndroidTester    1.0000  0.6667  0.8000     3.0    1.0000  0.6667  0.8000     3.0    1.0000  0.6667  0.8000     3.0
+AndroRAT         0.0000  0.0000  0.0000     1.0    0.0000  0.0000  0.0000     1.0    0.0000  0.0000  0.0000     1.0
+DroidJack        1.0000  1.0000  1.0000     4.0    1.0000  1.0000  1.0000     4.0    1.0000  1.0000  1.0000     4.0
+Saefko           0.7500  0.7500  0.7500     4.0    0.8000  1.0000  0.8889     4.0    0.6667  1.0000  0.8000     4.0
+SpyMAX           1.0000  0.7500  0.8571     4.0    1.0000  0.7500  0.8571     4.0    1.0000  0.7500  0.8571     4.0
+
+Bảng 4 - thời gian (ms/phiên):
+     binary  multiclass
+64     0.32        0.31
+128    0.37        0.33
+256    0.31        0.38
+
+# Kết thúc: 2026-12-18 19:06:52 - tổng thời gian 0.1 phút

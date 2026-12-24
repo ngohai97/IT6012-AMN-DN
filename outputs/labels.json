@@ -1,0 +1,39 @@
+{
+  "label_level": "category",
+  "binary": [
+    "Benign",
+    "Malware"
+  ],
+  "multiclass": [
+    "Benign",
+    "AhMyth",
+    "AndroidTester",
+    "AndroRAT",
+    "DroidJack",
+    "Saefko",
+    "SpyMAX"
+  ],
+  "categories": [
+    "AhMyth",
+    "AndroidTester",
+    "AndroRAT",
+    "DroidJack",
+    "Saefko",
+    "SpyMAX"
+  ],
+  "family_to_category": {
+    "AhMyth": "AhMyth",
+    "AndroRAT": "AndroRAT",
+    "AndroidTester": "AndroidTester",
+    "Benign": "Benign",
+    "DroidJack": "DroidJack",
+    "Saefko": "Saefko",
+    "SpyMAX": "SpyMAX"
+  },
+  "unknown_families": [],
+  "group_by": "file",
+  "n_tdp": 5,
+  "kmax": 256,
+  "min_tdp": 3,
+  "bg_filter": true
+}
